@@ -12,6 +12,24 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.2.4</title>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.2.4</h2>
+        <ul>
+          <li>Squat breaks no longer count reps while you stay seated or lie down, even with another face or body in view</li>
+          <li>Squats count again when something at the edge of the camera's view looks like a person</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.2.4/ApexForm-1.2.4.dmg"
+        sparkle:edSignature="Sl3Ti5BDCDZdtmj8GQr+QuZjpX6vWN8SINtZJFK8hw9d3zWVbKKZ5aN61ti/n3NUUIokEPfY/JK9WVNJWB58Bg=="
+        length="25416644"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.3</title>
       <sparkle:version>35</sparkle:version>
       <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
