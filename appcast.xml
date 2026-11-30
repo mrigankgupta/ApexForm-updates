@@ -12,6 +12,26 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.2.5</title>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <pubDate>Mon, 30 Nov 2026 18:20:42 +0000</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.2.5</h2>
+        <ul>
+          <li>Squats count once each when you stand close to the camera, and a break asks you to step back when it can't see you stand up</li>
+          <li>Messages show how serious they are, and warnings are easy to read in light mode</li>
+          <li>Settings is split into tabs and fits on a laptop screen</li>
+          <li>Subscribing from Settings opens checkout on apexform.me</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.2.5/ApexForm-1.2.5.dmg"
+        sparkle:edSignature="auldTBDDT/Ob/5GjExp5yrQ3wWbe4IyRV/G3TN4Dx/OhUkrQZatlARdCwqs7mQDOTxoC+92I3BTaTJ1nI9aNAA=="
+        length="25442212"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.4</title>
       <sparkle:version>36</sparkle:version>
       <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
