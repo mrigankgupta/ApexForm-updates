@@ -12,6 +12,28 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.2.7</title>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 11:21:21 +0000</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.2.7</h2>
+        <ul>
+          <li>Changing Flow Duration takes effect right away, and turning breaks back on from Off no longer needs ApexForm reopened</li>
+          <li>Reading or watching something at your desk no longer skips a break</li>
+          <li>The menu bar icon shows when ApexForm is paused, or has no camera or AirPods to use</li>
+          <li>The break mix is on the Breaks tab: pick the exercises and answer the three questions in place</li>
+          <li>Menu items that open a window now close the menu</li>
+          <li>The download opens to the usual drag-to-Applications window, and ApexForm offers to move itself there and tidy up the installer</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.2.7/ApexForm-1.2.7.dmg"
+        sparkle:edSignature="TvSnyxkWS1w/5NPCQY2zX0lfKtyF9NsSNXzxXastvwwP0iz0OrwEgBk78lHXhMlVNhlameapEBpkBlaXeu2IDA=="
+        length="24074280"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.6</title>
       <sparkle:version>38</sparkle:version>
       <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
