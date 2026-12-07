@@ -12,6 +12,27 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.2.8</title>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+      <pubDate>Mon, 07 Dec 2026 17:23:48 +0000</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.2.8</h2>
+        <ul>
+          <li>On a call, posture cues stay private: the chime plays only in headphones or AirPods, the screen doesn't shake, and Desk Reset waits until the call ends</li>
+          <li>A torso twist counts as soon as you've turned far enough, so you never hold the turn waiting for the number to go up</li>
+          <li>Twists no longer count while you sit turned away or step out of view</li>
+          <li>A Desk Reset no longer closes itself a few seconds after you end the one before it</li>
+          <li>Sitting close to the camera, or twisting in a break, no longer starts a standing session</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.2.8/ApexForm-1.2.8.dmg"
+        sparkle:edSignature="HRPfTjzV50cBABt/Q3UaU41NPkGDUcHKuHu7Lr3Ynh94QOe9IWwqBpmVkdeCKkaPYxUVXfC0ofc15Vr4qhJnAQ=="
+        length="24075603"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.7</title>
       <sparkle:version>39</sparkle:version>
       <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
