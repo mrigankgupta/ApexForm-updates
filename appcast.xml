@@ -12,6 +12,25 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.3.0</title>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <pubDate>Wed, 09 Dec 2026 18:49:49 GMT</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.3.0</h2>
+        <ul>
+          <li>Pick your coach in Settings → Breaks: the cat, a new dog, or Off</li>
+          <li>Blink breaks now show your coach too, with a cheer at the end</li>
+          <li>Camera mode uses about a quarter less CPU</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.3.0/ApexForm-1.3.0.dmg"
+        sparkle:edSignature="cHAH+TRYbkIKGdWtRoE5YYy8J/ActhOMBISVxvTCce36GTzspBipTwaCXr3rhG9G8PnNeYlWbawsQvNiD2l7Bg=="
+        length="33411546"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.8</title>
       <sparkle:version>40</sparkle:version>
       <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
