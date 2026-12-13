@@ -12,6 +12,25 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.4.2</title>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <pubDate>Sun, 13 Dec 2026 14:38:29 GMT</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.4.2</h2>
+        <ul>
+          <li>Fixed: Siri listening for its name counted as a call, which could hold back every Desk Reset and mute the posture chime on your Mac’s speakers</li>
+          <li>When a Desk Reset waits because another app is using the microphone, the menu now names the app</li>
+          <li>Fixed: choosing Subscribe could open Settings behind the app you were using</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.4.2/ApexForm-1.4.2.dmg"
+        sparkle:edSignature="szbDPQUb1nEc/a3sUSSUiJBksKCToFgsXOwTx/ajJExYG/X+a6LvELj3EF/vNmqbd+sMuJAEWwSFaEMJ2ry4DA=="
+        length="35960351"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.4.1</title>
       <sparkle:version>44</sparkle:version>
       <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
