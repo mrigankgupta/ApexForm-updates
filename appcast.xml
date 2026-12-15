@@ -12,6 +12,27 @@
         https://raw.githubusercontent.com/mrigankgupta/ApexForm-updates/main/appcast.xml
     -->
     <item>
+      <title>Version 1.4.3</title>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <pubDate>Tue, 15 Dec 2026 14:45:18 GMT</pubDate>
+      <description><![CDATA[
+        <h2>ApexForm 1.4.3</h2>
+        <ul>
+          <li>New: Desk Resets during calls, in Settings → Breaks, on by default. Turn it off to have a Desk Reset wait until your call ends</li>
+          <li>A Desk Reset waits while Zoom is sharing your screen, a meeting app is in front, or your screen is mirrored, and the menu says which</li>
+          <li>ApexForm remembers which camera you calibrated with, and asks you to recalibrate when you use another</li>
+          <li>With more than one account on your Mac, ApexForm lets go of the camera while another account is on screen</li>
+          <li>Fixed: squats and twists count reliably again a few steps back from the camera</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.4.3/ApexForm-1.4.3.dmg"
+        sparkle:edSignature="TxBDCjH4FqK8IGFVEWu/aDr7ACv0Lu35EqmbVN25M4o2y6ITuZ9m4zndG8WnCjXyL97zKyk6o7cbylP3pZtBDA=="
+        length="35980725"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.4.2</title>
       <sparkle:version>45</sparkle:version>
       <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
