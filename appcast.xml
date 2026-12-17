@@ -13,9 +13,9 @@
     -->
     <item>
       <title>Version 1.4.3</title>
-      <sparkle:version>49</sparkle:version>
+      <sparkle:version>52</sparkle:version>
       <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
-      <pubDate>Tue, 15 Dec 2026 14:45:18 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 03:28:20 GMT</pubDate>
       <description><![CDATA[
         <h2>ApexForm 1.4.3</h2>
         <ul>
@@ -24,12 +24,15 @@
           <li>ApexForm remembers which camera you calibrated with, and asks you to recalibrate when you use another</li>
           <li>With more than one account on your Mac, ApexForm lets go of the camera while another account is on screen</li>
           <li>Fixed: squats and twists count reliably again a few steps back from the camera</li>
+          <li>Squats count when you stand up out of the top of the camera’s view, and the coach cat finishes the last squat with you before it celebrates</li>
+          <li>Squat tips are fewer and only ask for what you can do from your desk</li>
+          <li>On new installs, the posture card starts at the top center of the screen</li>
         </ul>
       ]]></description>
       <enclosure
         url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.4.3/ApexForm-1.4.3.dmg"
-        sparkle:edSignature="TxBDCjH4FqK8IGFVEWu/aDr7ACv0Lu35EqmbVN25M4o2y6ITuZ9m4zndG8WnCjXyL97zKyk6o7cbylP3pZtBDA=="
-        length="35980725"
+        sparkle:edSignature="DLm0n7VGDZArSKZwknJ0ABu1dutNFGviXsF/kLU5UQppImr1tA4d6CR9xSExIyJuP+VY1y2Z3al5Usga3xPEDw=="
+        length="35994838"
         type="application/octet-stream" />
     </item>
     <item>
