@@ -13,9 +13,9 @@
     -->
     <item>
       <title>Version 1.4.3</title>
-      <sparkle:version>54</sparkle:version>
+      <sparkle:version>55</sparkle:version>
       <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
-      <pubDate>Sun, 20 Dec 2026 07:52:57 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 14:30:45 GMT</pubDate>
       <description><![CDATA[
         <h2>ApexForm 1.4.3</h2>
         <ul>
@@ -27,14 +27,15 @@
           <li>Squats count when you stand up out of the top of the camera’s view, and the coach cat finishes the last squat with you before it celebrates</li>
           <li>The coach cat moves with you through the whole squat, even when your shoulders drop out of the camera’s view</li>
           <li>Squat tips are fewer and only ask for what you can do from your desk</li>
+          <li>Fixed: the posture card comes up reliably when you stay slouched</li>
           <li>Fixed: ApexForm closes your Mac’s speaker a few seconds after each sound, instead of holding it open</li>
           <li>On new installs, the posture card starts at the top center of the screen</li>
         </ul>
       ]]></description>
       <enclosure
         url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.4.3/ApexForm-1.4.3.dmg"
-        sparkle:edSignature="vuoGmkhPqVzyAZaATU3czTzCBNZx6TRAMvXm9tH0kVJMEUqHUPW7tvl5/FM0KII77PkeDwa+zJx5IeFGyfSNBg=="
-        length="36011216"
+        sparkle:edSignature="jHG/c8Fj9FJcVMRLePB3HuXJQxWGJrNbCiP2Axc/4SomRnB5JCrE/l2IiVc/G0cjMeJxJ1PMveTBiOH+SSbxBQ=="
+        length="36011473"
         type="application/octet-stream" />
     </item>
     <item>
