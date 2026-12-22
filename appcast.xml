@@ -13,12 +13,18 @@
     -->
     <item>
       <title>Version 1.4.3</title>
-      <sparkle:version>55</sparkle:version>
+      <sparkle:version>56</sparkle:version>
       <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
-      <pubDate>Sun, 20 Dec 2026 14:30:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:22:06 GMT</pubDate>
       <description><![CDATA[
         <h2>ApexForm 1.4.3</h2>
         <ul>
+          <li>New: meet the coach cat in the first minute. Setup is about a minute, with three squats together</li>
+          <li>New: on the free plan, one squat Desk Reset a day with the coach cat</li>
+          <li>New: This Week shows how many days you’ve moved with the coach cat</li>
+          <li>Squats count as you stand up out of the camera’s view, so the count keeps up with you</li>
+          <li>Every Desk Reset shows End break, so you can always leave</li>
+          <li>Buying Pro switches on squats and twists with the coach</li>
           <li>New: Desk Resets during calls, in Settings → Breaks, on by default. Turn it off to have a Desk Reset wait until your call ends</li>
           <li>A Desk Reset waits while Zoom is sharing your screen, a meeting app is in front, or your screen is mirrored, and the menu says which</li>
           <li>ApexForm remembers which camera you calibrated with, and asks you to recalibrate when you use another</li>
@@ -34,8 +40,8 @@
       ]]></description>
       <enclosure
         url="https://github.com/mrigankgupta/ApexForm-updates/releases/download/v1.4.3/ApexForm-1.4.3.dmg"
-        sparkle:edSignature="jHG/c8Fj9FJcVMRLePB3HuXJQxWGJrNbCiP2Axc/4SomRnB5JCrE/l2IiVc/G0cjMeJxJ1PMveTBiOH+SSbxBQ=="
-        length="36011473"
+        sparkle:edSignature="XtOZxcIXCtc/tiDjEyRzusGSQpdHGXr6MlllZ1qte4EAJ8ps2krkFH60W+81n+IyGSQ3gqPQGaIDBfznACL1Ag=="
+        length="36167246"
         type="application/octet-stream" />
     </item>
     <item>
